@@ -1,0 +1,382 @@
+{
+ "settings": {
+  "vmin_dbfs": -120,
+  "vmax_dbfs": 0,
+  "window": 2048,
+  "axis": "mel"
+ },
+ "prompts": [
+  {
+   "key": "door",
+   "name": "Door",
+   "prompt": "Heavy wooden door slowly creaks closed, then shuts with medium force and a clean, solid impact. Close perspective, dry room.",
+   "channels": "Mono",
+   "top_hz": 22100.0,
+   "longest_s": 6.006,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9616667530100517
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.845268699867438
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.745279279572993
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6124725935822108
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.3979675722772493
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.21717548634328132
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.027738948014581877
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 4.338,
+     "img": "figures/partA/door_library.webp",
+     "audio": "audio/partA/door_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 5.631,
+     "img": "figures/partA/door_elevenlabs.webp",
+     "audio": "audio/partA/door_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 6.006,
+     "img": "figures/partA/door_stableaudio.webp",
+     "audio": "audio/partA/door_stableaudio.mp4"
+    }
+   }
+  },
+  {
+   "key": "footsteps",
+   "name": "Footsteps",
+   "prompt": "High heel footsteps walking on clean concrete, close perspective, dry room.",
+   "channels": "Mono",
+   "top_hz": 22100.0,
+   "longest_s": 6.798,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9616667530100517
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.845268699867438
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.745279279572993
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6124725935822108
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.3979675722772493
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.21717548634328132
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.027738948014581877
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 6.798,
+     "img": "figures/partA/footsteps_library.webp",
+     "audio": "audio/partA/footsteps_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 6.465,
+     "img": "figures/partA/footsteps_elevenlabs.webp",
+     "audio": "audio/partA/footsteps_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 6.006,
+     "img": "figures/partA/footsteps_stableaudio.webp",
+     "audio": "audio/partA/footsteps_stableaudio.mp4"
+    }
+   }
+  },
+  {
+   "key": "campfire",
+   "name": "Campfire",
+   "prompt": "Campfire crackling and popping, crisp crackles over a soft roar of burning wood, close perspective.",
+   "channels": "Mono",
+   "top_hz": 22300.0,
+   "longest_s": 5.923,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9617626218800998
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.8456556724322373
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.7459163189464534
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6134417735365125
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.3994732148489115
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.21913327775056612
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.030170507450965722
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 5.923,
+     "img": "figures/partA/campfire_library.webp",
+     "audio": "audio/partA/campfire_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 5.923,
+     "img": "figures/partA/campfire_elevenlabs.webp",
+     "audio": "audio/partA/campfire_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 5.923,
+     "img": "figures/partA/campfire_stableaudio.webp",
+     "audio": "audio/partA/campfire_stableaudio.mp4"
+    }
+   }
+  },
+  {
+   "key": "car",
+   "name": "Car",
+   "prompt": "Stereo car pass by, right to left, medium speed, pavement, close perspective.",
+   "channels": "Stereo",
+   "top_hz": 22100.0,
+   "longest_s": 6.757,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9616667530100517
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.845268699867438
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.745279279572993
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6124725935822108
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.3979675722772493
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.21717548634328132
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.027738948014581877
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 6.757,
+     "img": "figures/partA/car_library.webp",
+     "audio": "audio/partA/car_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 6.59,
+     "img": "figures/partA/car_elevenlabs.webp",
+     "audio": "audio/partA/car_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 6.006,
+     "img": "figures/partA/car_stableaudio.webp",
+     "audio": "audio/partA/car_stableaudio.mp4"
+    }
+   }
+  },
+  {
+   "key": "birds",
+   "name": "Birds",
+   "prompt": "Forest birds, light insects, quiet leaves rustling, daytime, stereo.",
+   "channels": "Stereo",
+   "top_hz": 22300.0,
+   "longest_s": 10.01,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9617626218800998
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.8456556724322373
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.7459163189464534
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6134417735365125
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.3994732148489115
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.21913327775056612
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.030170507450965722
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 10.01,
+     "img": "figures/partA/birds_library.webp",
+     "audio": "audio/partA/birds_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 10.01,
+     "img": "figures/partA/birds_elevenlabs.webp",
+     "audio": "audio/partA/birds_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 10.01,
+     "img": "figures/partA/birds_stableaudio.webp",
+     "audio": "audio/partA/birds_stableaudio.mp4"
+    }
+   }
+  },
+  {
+   "key": "city",
+   "name": "City",
+   "prompt": "Busy city street, traffic, distant police siren, crowd walla, stereo.",
+   "channels": "Stereo",
+   "top_hz": 24000.0,
+   "longest_s": 10.01,
+   "yticks": [
+    {
+     "hz": 100,
+     "label": "100",
+     "y": 0.9625277929046395
+    },
+    {
+     "hz": 500,
+     "label": "500",
+     "y": 0.8487442682791232
+    },
+    {
+     "hz": 1000,
+     "label": "1k",
+     "y": 0.7510008064325188
+    },
+    {
+     "hz": 2000,
+     "label": "2k",
+     "y": 0.6211772190280906
+    },
+    {
+     "hz": 5000,
+     "label": "5k",
+     "y": 0.41149040112190294
+    },
+    {
+     "hz": 10000,
+     "label": "10k",
+     "y": 0.2347592599509949
+    },
+    {
+     "hz": 20000,
+     "label": "20k",
+     "y": 0.04957783773694158
+    }
+   ],
+   "clips": {
+    "library": {
+     "duration_s": 10.01,
+     "img": "figures/partA/city_library.webp",
+     "audio": "audio/partA/city_library.mp4"
+    },
+    "elevenlabs": {
+     "duration_s": 10.0,
+     "img": "figures/partA/city_elevenlabs.webp",
+     "audio": "audio/partA/city_elevenlabs.mp4"
+    },
+    "stableaudio": {
+     "duration_s": 10.01,
+     "img": "figures/partA/city_stableaudio.webp",
+     "audio": "audio/partA/city_stableaudio.mp4"
+    }
+   }
+  }
+ ]
+}

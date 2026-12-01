@@ -3,7 +3,7 @@
 The results page for my listening study on AI sound effects. A blind panel of professional sound editors and everyday listeners judged sound effects from ElevenLabs, Stable Audio 3 and HunyuanVideo Foley against recordings from my own library, heard alone, under picture and cut into finished scenes.
 
 **Page:** https://jsingletonsound.github.io/sfx-eval/
-**Full paper:** [paper/Singleton_Common_Thread_Judging_AI_SoundEffects.pdf](paper/Singleton_Common_Thread_Judging_AI_SoundEffects.pdf)
+**Full paper:** [paper/Singleton_Common_Thread_Judging_AI_Sound.pdf](paper/Singleton_Common_Thread_Judging_AI_Sound.pdf)
 
 ## What's here
 
